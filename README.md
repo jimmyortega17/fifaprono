@@ -53,3 +53,11 @@ El preentrenamiento usa únicamente partidos anteriores al inicio del Mundial, y
 
 Los scripts originales (`modelo_liga1_walkforward.py`, `modelo_mundial2026_v2.py`, `pronostico*.py`, etc.) se
 conservan sin cambios. `backtest.py` usa `modelo_liga1_walkforward.py` como referencia.
+
+## Ligas de clubes (`clubes.py`)
+Descarga resultados y cuotas de cierre de football-data.co.uk (Premier, LaLiga, Serie A, Bundesliga, Ligue 1, Turquía,
+Grecia, segundas divisiones, Noruega, Dinamarca, Austria), corre el modelo estadístico con backtest walk-forward semanal
+y lo compara con la casa. Resultados en `RESULTADOS_CLUBES.md`.
+
+    python clubes.py --backtest
+    python clubes.py --actualizar --partidos "Juventus-Udinese" --cuotas 1.43,3.9,8.2,2.48,1.44
